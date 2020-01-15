@@ -6,4 +6,6 @@ TOC:
 [[More text formatting options]]  
 [[Links]]  
 [[Images]]  
-[[Lists]]
+[[Lists]]  
+[[Nested lists]]  
+[[Code]]   
