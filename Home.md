@@ -8,4 +8,7 @@ Welcome to the Wiki dedicated to Markdown!
 [[Images]]  
 [[Lists]]  
 [[Nested lists]]  
-[[Code]]   
+[[Code]] 
+[[Advanced formatting]]  
+[[Tables]]  
+[[P.S.]] 
