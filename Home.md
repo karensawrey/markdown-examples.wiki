@@ -1,6 +1,6 @@
 Welcome to the Wiki dedicated to Markdown!
 
-TOC:  
+**TOC**  
 [[Headings]]  
 [Basic text formatting](Basic-text-formatting)  
 [[More text formatting options]]  
