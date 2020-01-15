@@ -1,4 +1,4 @@
-Welcome to the Wiki dedicated to Markdown!
+Welcome to this Markdown-dedicated wiki!
 
 **TOC**  
 * [[Headings]]  
