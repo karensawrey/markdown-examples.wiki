@@ -5,3 +5,4 @@ TOC:
 [Basic text formatting](Basic-text-formatting)  
 [[More text formatting options]]  
 [[Links]]  
+[[Images]]  
