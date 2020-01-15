@@ -1,4 +1,5 @@
 Welcome to the Markdown-examples Wiki!
 
 TOC:  
-[[Headings]]
+[[Headings]]  
+[[Basic-text-formatting]]
